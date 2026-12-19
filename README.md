@@ -4,6 +4,16 @@ I build and maintain iPhone apps in **Swift, SwiftUI, UIKit and Objective-C**. I
 
 I can take a feature from Figma to TestFlight, improve a live app, fix bugs in an existing codebase, or help with subscriptions and App Store releases. [Message me on LinkedIn](https://www.linkedin.com/in/jaseelthedev/) with what you’re building and what you need shipped.
 
+## Featured case study: Pulse Monitor
+
+**An iPhone wellness app that turns a camera-based pulse estimate into a reading you can track and revisit.**
+
+I designed, built and published the app. The iPhone camera and flash produce an on-device pulse estimate, and the app shows a live signal-quality indicator while you measure. You can save readings, review trends, export a PDF report, and optionally save heart-rate readings to Apple Health.
+
+**A product decision:** the camera estimates pulse only. Blood pressure and blood glucose are separate, manually entered diary readings. The app is designed for wellness, not diagnosis.
+
+[See Pulse Monitor on the App Store](https://apps.apple.com/us/app/pulse-monitor-heart-rate-app/id6746646414). The production repository is private.
+
 ## Apps I’ve published independently
 
 | App | What it does |
