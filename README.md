@@ -72,15 +72,6 @@ Tap an icon or store link to see the public listing. Only stores where I could v
       <a href="https://play.google.com/store/apps/details?id=com.travelrights.tonetuck">Google Play</a>
     </td>
   </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://apps.apple.com/in/app/m3u-player-iptv-sportem/id6813433954"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d4/98/b9/d498b914-f208-f38f-1a2a-50de0c05ed60/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg" width="56" height="56" alt="Sportem app icon"></a><br>
-      <strong>Sportem</strong><br>
-      M3U playlist player<br>
-      <a href="https://apps.apple.com/in/app/m3u-player-iptv-sportem/id6813433954">App Store</a>
-    </td>
-    <td width="50%"></td>
-  </tr>
 </table>
 
 ### Everyday tools
@@ -121,12 +112,7 @@ Tap an icon or store link to see the public listing. Only stores where I could v
       Vehicle information utility<br>
       <a href="https://apps.apple.com/in/app/vehiclerc/id6773203874">App Store</a>
     </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://play.google.com/store/apps/details?id=com.travelrights"><img src="https://play-lh.googleusercontent.com/gwltJEwL3GiiRsaMG1DckpRkk3wvncgm_2J7kn_tBXPOkFmcrIJZIiYYRi0tyCscYSr7yB6xqPSy49yEDZknaA=s96-br30" width="56" height="56" alt="Travel Right app icon"></a><br>
-      <strong>Travel Right</strong><br>
-      Compare flights<br>
-      <a href="https://play.google.com/store/apps/details?id=com.travelrights">Google Play</a>
-    </td>
+    <td width="50%"></td>
   </tr>
 </table>
 
